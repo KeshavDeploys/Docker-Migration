@@ -22,8 +22,8 @@ services:
       mysql:
         condition: service_healthy
 
-  frontend:
-    build: ./frontend
+  front:
+    build: ./front
     ports:
       - "80:80"
     depends_on:

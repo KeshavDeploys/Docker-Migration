@@ -1,0 +1,13 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Environment variables
+.env
+backend/.env
+
+# Docker
+*.log
+
+# OS
+.DS_Store
