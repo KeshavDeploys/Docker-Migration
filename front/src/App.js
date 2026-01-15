@@ -14,7 +14,7 @@ function App() {
   const addTask = async () => {
     if (!title.trim()) return;
 
-    const res = await fetch("http://localhost:3000/tasks", {
+    const res = await fetch("/api/tasks", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ title })
@@ -25,9 +25,8 @@ function App() {
     setTitle("");
   };
 
-  // ❌ DELETE TASK  ✅ NEW
   const deleteTask = async (id) => {
-    await fetch(`http://localhost:3000/tasks/${id}`, {
+    await fetch(`/api/tasks/${id}`, {
       method: "DELETE"
     });
 
